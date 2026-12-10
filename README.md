@@ -72,21 +72,61 @@ Certain API endpoints are accessible only to authenticated users.
 - It also provides the foundation for implementing user-specific operations and personalized application features.
 
 
-🛠️ Technologies & Tools
-The project incorporates the following technologies and development tools:
-Technology	Purpose
-Python	Main programming language for backend development
-FastAPI	Backend framework for building RESTful APIs
-Firebase	Backend infrastructure and cloud services
-Cloud Firestore	NoSQL database for storing menu and application data
-Firebase Authentication	User registration and authentication
-Firebase Admin SDK	Server-side Firebase integration and user management
-Pydantic	Data validation and request/response modeling
-REST API	Communication architecture between client and server
-JSON	Data exchange format
-Uvicorn	ASGI server for running the FastAPI application
-Postman	API testing and endpoint validation
-Python Virtual Environment	Dependency and project environment management
-dotenv	Environment variable configuration
-Visual Studio Code / Cursor	Development and debugging environment
-Git & GitHub	Version control and project documentation
+## 🛠️ Technologies & Tools
+
+The project was developed using the following technologies and tools:
+
+| Technology | Purpose |
+|---|---|
+| **Python** | Main programming language for backend development |
+| **FastAPI** | Building RESTful API endpoints and handling HTTP requests |
+| **Firebase Authentication** | User registration and authentication |
+| **Cloud Firestore** | Storing and managing menu data |
+| **Firebase Admin SDK** | Backend integration with Firebase services |
+| **Pydantic** | Data validation and model management |
+| **Postman** | Testing API endpoints and HTTP requests |
+| **Git & GitHub** | Version control and collaborative development |
+
+---
+
+## 🏗️ Backend Architecture
+
+The backend follows a modular architecture to separate API endpoints, data models, business logic, and Firebase integration.
+
+```text
+backend/
+│
+├── app/
+│   │
+│   ├── main.py                 # Application entry point
+│   │
+│   ├── core/                   # Core configuration and Firebase setup
+│   │   └── firebase.py
+│   │
+│   ├── models/                 # Pydantic data models
+│   │   ├── menu_item.py
+│   │   └── auth.py
+│   │
+│   ├── routers/                # API endpoint definitions
+│   │   ├── menu_items.py
+│   │   └── auth.py
+│   │
+│   ├── services/               # Business logic and database operations
+│   │   ├── menu_items.py
+│   │   └── auth.py
+│   │
+│   └── utils/                  # Utility functions
+│
+├── requirements.txt            # Project dependencies
+└── .env                        # Environment configuration
+```
+
+### Architecture Components
+
+- **Core:** Handles Firebase initialization and connection to backend services.
+- **Models:** Defines the data structures and validation rules using Pydantic.
+- **Routers:** Defines API endpoints and handles incoming HTTP requests.
+- **Services:** Contains business logic, including Firestore CRUD operations and Firebase Authentication processes.
+- **Main:** Initializes the FastAPI application and registers the API routers.
+
+This modular structure improves code organization, maintainability, and scalability.
