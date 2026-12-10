@@ -27,7 +27,7 @@ Users can create an account by providing their email address and password.
 - The backend communicates with Firebase Authentication to create new user accounts.
 - Upon successful registration, the system returns the user's unique Firebase UID and email address.
 
-<img width="350" height="500" alt="welcome page" src="https://github.com/user-attachments/assets/2477c42c-3d47-4381-9add-ab9daef13fe0" />
+<img width="350" height="500" alt="welcome page" src="https://github.com/user-attachments/assets/4e179991-46c2-41c3-9f4f-885df30533d0" />
 
 
 
@@ -39,7 +39,8 @@ Users can log in using their registered account credentials.
 - Firebase Authentication manages the authentication process and provides an authentication token.
 - The backend uses token verification to identify authenticated users and control access to protected API endpoints.
 
-<img width="350" height="500" alt="sign in" src="https://github.com/user-attachments/assets/25b16249-e8a3-48b8-8097-c4191b42c5a9" />
+<img width="350" height="500" alt="sign in" src="https://github.com/user-attachments/assets/f6876afe-f243-4037-9ed1-88be15c04b6a" />
+
 
 ### 3. Menu Management
 
@@ -49,7 +50,9 @@ The application supports CRUD (Create, Read, Update, Delete) operations for mana
 - Each menu item contains structured information such as name, description, price, and tags.
 - These operations allow menu items to be created, retrieved, updated, and deleted through the backend services.
 
-<img width="350" height="500" alt="example menu" src="https://github.com/user-attachments/assets/169e23dd-650c-4952-a2d1-a8f877cd0951" />
+<img width="350" height="500" alt="U3- menu detail" src="https://github.com/user-attachments/assets/489c3087-62f1-458f-9afd-ebdc9520c787" />
+<img width="350" height="500" alt="example menu" src="https://github.com/user-attachments/assets/33a1f833-3e55-47e3-86eb-d66bd195025f" />
+
 
 ### 4. API Communication
 
